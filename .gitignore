@@ -1,0 +1,16 @@
+# Środowisko wirtualne
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Pliki builda
+*.egg-info/
+build/
+dist/
+
+# Dane runtime, jeśli są generowane
+*.json
+!*.example.json

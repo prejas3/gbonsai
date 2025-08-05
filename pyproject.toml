@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gbonsai"
+version = "1.0.0"
+authors = [
+  { name=prejas3, email="example mail" },
+]
+description = "Generatywne drzewko bonsai w Twoim terminalu."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console :: Curses",
+    "Topic :: Artistic Software",
+]
+
+[project.scripts]
+gbonsai = "gbonsai.__main__:run"
