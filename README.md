@@ -1,16 +1,17 @@
 # gbonsai 🌱
 
-Generatywne bonsai w terminalu – ASCII art rosnącego drzewka 🌳
+Generative terminal bonsai tree – ASCII
 
 ## Instalacja
 
 ```bash
-pip install git+https://github.com/twoj-user/gbonsai.git
+pip install git+https://github.com/prejas3gbonsai.git
 
 ```locally
 git clone https://github.com/twoj-user/gbonsai.git
 cd gbonsai
-pip install .
+pipx install .
 
 ## Usage
 gbonsai
+gbonasi -c

@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "gbonsai"
 version = "1.0.0"
 authors = [
-  { name=prejas3, email="example mail" },
+  { name="prejas3", email="szymonjankiewicz67@gmail.com" },
 ]
 description = "Generatywne drzewko bonsai w Twoim terminalu."
 readme = "README.md"
